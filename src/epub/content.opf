@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/anna-katharine-green/that-affair-next-door</dc:identifier>
 		<dc:date>2025-09-15T19:55:00Z</dc:date>
@@ -44,11 +44,11 @@
 		<meta id="collection-2" property="belongs-to-collection">Amelia Butterworth</meta>
 		<meta property="collection-type" refines="#collection-2">series</meta>
 		<meta property="group-position" refines="#collection-2">1</meta>
-		<dc:description id="description">Mysterious midnight visitors to a New York mansion are observed by a spinster living next door.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>Mysterious midnight visitors to a New York mansion are observed by a spinster living next door.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;When &lt;a href="https://standardebooks.org/collections/amelia-butterworth"&gt;Miss Amelia Butterworth&lt;/a&gt; observes a couple entering the neighboring Van Burnam mansion, her instinct tells her that something isn’t right. Investigating, she discovers a woman’s body and realizes she has stumbled upon a murder, and that she’s a vitally important witness. But Miss Butterworth aspires to be more than simply a witness, however important—she sets out to solve the crime. Initially she works in competition with the famed New York detective, &lt;a href="https://standardebooks.org/collections/mr-gryce"&gt;Ebenezer Gryce&lt;/a&gt;, but as the mystery deepens, nothing but their cooperation will lead to the truth.&lt;/p&gt;
 			&lt;p&gt;With the creation of the character of Miss Butterworth, &lt;a href="https://standardebooks.org/ebooks/anna-katharine-green"&gt;Anna Katharine Green&lt;/a&gt; anticipated by thirty years the advent of &lt;a href="https://standardebooks.org/ebooks/agatha-christie"&gt;Agatha Christie’s&lt;/a&gt; more famous elder spinster and amateur sleuth, &lt;a href="https://standardebooks.org/collections/miss-marple"&gt;Miss Marple&lt;/a&gt;.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/21617</dc:source>
 		<dc:source>https://archive.org/details/thataffairnextd02greegoog</dc:source>
